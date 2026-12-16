@@ -1,0 +1,46 @@
+Read1 before filtering:
+total reads: 8052866
+total bases: 1120317069
+Q20 bases: 1110458714(99.12%)
+Q30 bases: 1084452110(96.7987%)
+
+Read2 before filtering:
+total reads: 8052866
+total bases: 1088336528
+Q20 bases: 1047983606(96.2922%)
+Q30 bases: 978602348(89.9173%)
+
+Read1 after filtering:
+total reads: 8051126
+total bases: 1120069264
+Q20 bases: 1110325548(99.1301%)
+Q30 bases: 1084335214(96.8097%)
+
+Read2 after filtering:
+total reads: 8051126
+total bases: 1088111969
+Q20 bases: 1048249931(96.3366%)
+Q30 bases: 978896981(89.9629%)
+
+Filtering result:
+reads passed filter: 16102252
+reads failed due to low quality: 18
+reads failed due to too many N: 0
+reads failed due to too short: 3462
+reads failed due to low complexity: 0
+reads with adapter trimmed: 1042
+bases trimmed due to adapters: 2313
+reads with polyX in 3' end: 18677
+bases trimmed in polyX tail: 178215
+reads corrected by overlap analysis: 381752
+bases corrected by overlap analysis: 566113
+
+Duplication rate: 0.0946992%
+
+Insert size peak (evaluated by paired-end reads): 61
+
+JSON report: /outputs/TEDreads_mgx/SRR17048938_fastp.json
+HTML report: /outputs/TEDreads_mgx/SRR17048938_fastplog.html
+
+fastp -i /inputs/SRR17048938_nonhuman_1.fastq.gz -I /inputs/SRR17048938_nonhuman_2.fastq.gz -o /outputs/TEDreads_fqs/SRR17048938_R1_te.fastq.gz -O /outputs/TEDreads_fqs/SRR17048938_R2_te.fastq.gz -h /outputs/TEDreads_mgx/SRR17048938_fastplog.html -j /outputs/TEDreads_mgx/SRR17048938_fastp.json --trim_poly_x --cut_window_size 4 --thread 16 --low_complexity_filter --correction --average_qual 10 --length_required 60 --cut_front --cut_front_mean_quality 20 --cut_tail --cut_tail_mean_quality 15
+fastp v0.24.0, time used: 44 seconds

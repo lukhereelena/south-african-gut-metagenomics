@@ -1,0 +1,11 @@
+Package: SouthAfricanGutMicrobiome
+Title: Exploratory Functional Profiling of the South African Gut Microbiome
+Version: 1.0.0
+Description: Reproducible exploratory analysis of South African shotgun metagenomic data, with a focus on microbial functional profiles and histidine and urocanate metabolism-related genes.
+Authors@R: person("Elena", "Lukhere", role = c("aut", "cre"))
+Depends: R (>= 4.5.0)
+Imports:
+    phyloseq (== 1.54.2),
+    ggplot2 (== 4.0.5),
+    readr (== 2.2.0)
+Encoding: UTF-8

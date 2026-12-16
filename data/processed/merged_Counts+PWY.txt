@@ -1,0 +1,293 @@
+	Tier1	Tier2	Tier3	Tier4	Tier5	PWYname	SRR17048881	SRR17048885	SRR17048888	SRR17048932	SRR17048935	SRR17048938	SRR17048941	SRR17048944	SRR17048947	SRR17048950
+map04214	Cellular Processes	Cell growth and death	Apoptosis - fly	Apoptosis - fly	map04214	map04214	24.07	62.16	20.3	12.08	11.24	22.16	14.6	11.36	23.87	19.19
+map04210	Cellular Processes	Cell growth and death	Apoptosis	Apoptosis	map04210	map04210	14.54	66.16	26.65	12.35	64.7	20.25	13.1	29.55	56.21	17.82
+map04112	Cellular Processes	Cell growth and death	Cell cycle - Caulobacter	Cell cycle - Caulobacter	map04112	map04112	29.07	118.66	43.01	34.2	149.98	26.71	19.28	33.37	40.32	62.23
+map04111	Cellular Processes	Cell growth and death	Cell cycle - yeast	Cell cycle - yeast	map04111	map04111	29.38	0	20.9	19.69	6.9	15.86	6.62	14.81	656	17.13
+map04110	Cellular Processes	Cell growth and death	Cell cycle	Cell cycle	map04110	map04110	18.75	0	16.31	0	7.33	16.47	0	12.61	0	16.18
+map04218	Cellular Processes	Cell growth and death	Cellular senescence	Cellular senescence	map04218	map04218	0	0	16.6	0	0	18.35	0	0	0	13.12
+map04216	Cellular Processes	Cell growth and death	Ferroptosis	Ferroptosis	map04216	map04216	0	0	0	0	0	0	0	0	0	43.86
+map04113	Cellular Processes	Cell growth and death	Meiosis - yeast	Meiosis - yeast	map04113	map04113	29.92	94.18	24.14	20.02	17.8	15.57	10.47	15.32	53.86	16.84
+map04217	Cellular Processes	Cell growth and death	Necroptosis	Necroptosis	map04217	map04217	0	0	22.13	0	0	0	0	0	0	0
+map04114	Cellular Processes	Cell growth and death	Oocyte meiosis	Oocyte meiosis	map04114	map04114	0	0	18.34	7.65	0	16.55	0	0	0	0
+map04115	Cellular Processes	Cell growth and death	p53 signaling pathway	p53 signaling pathway	map04115	map04115	22	0	17.42	0	0	15.75	15.25	0	0	0
+map02030	Cellular Processes	Cell motility	Bacterial chemotaxis	Bacterial chemotaxis	map02030	map02030	175.1	179.85	78.92	42.2	20.05	30.63	23.87	23.98	86	56.98
+map04820	Cellular Processes	Cell motility	Cytoskeleton in muscle cells	Cytoskeleton in muscle cells	map04820	map04820	0	0	24.98	13.33	33.59	22.65	23.57	19.71	35.43	20.46
+map02040	Cellular Processes	Cell motility	Flagellar assembly	Flagellar assembly	map02040	map02040	333.86	320.14	178.36	102.38	20.81	30.44	22.22	43.69	73.3	108.74
+map04814	Cellular Processes	Cell motility	Motor proteins	Motor proteins	map04814	map04814	5.5	4.5	19.71	11.39	11.5	17.52	0	29.1	4.33	10.13
+map04810	Cellular Processes	Cell motility	Regulation of actin cytoskeleton	Regulation of actin cytoskeleton	map04810	map04810	0	0	0	0	0	0	0	0	0	13.63
+map04520	Cellular Processes	Cellular community - eukaryotes	Adherens junction	Adherens junction	map04520	map04520	0	0	0	0	0	0	0	0	0	11.88
+map04540	Cellular Processes	Cellular community - eukaryotes	Gap junction	Gap junction	map04540	map04540	0	0	0	0	0	0	9.67	0	0	0
+map04550	Cellular Processes	Cellular community - eukaryotes	Signaling pathways regulating pluripotency of stem cells	Signaling pathways regulating pluripotency of stem cells	map04550	map04550	32.83	11	21.08	8.28	12.75	18.35	14	17.57	16	24.36
+map04530	Cellular Processes	Cellular community - eukaryotes	Tight junction	Tight junction	map04530	map04530	0	0	0	0	0	0	22.5	12.14	0	10.92
+map02026	Cellular Processes	Cellular community - prokaryotes	Biofilm formation - Escherichia coli	Biofilm formation - Escherichia coli	map02026	map02026	61.92	328.33	52.95	29.02	21.85	21.19	14.74	20.23	109	31.37
+map02025	Cellular Processes	Cellular community - prokaryotes	Biofilm formation - Pseudomonas aeruginosa	Biofilm formation - Pseudomonas aeruginosa	map02025	map02025	214.61	157.09	127.15	33.12	21.94	29.39	14.39	24.99	44.25	41.29
+map05111	Cellular Processes	Cellular community - prokaryotes	Biofilm formation - Vibrio cholerae	Biofilm formation - Vibrio cholerae	map05111	map05111	115.87	267.17	116.76	61.72	77.94	21.65	25.83	29.03	81.4	60.44
+map02024	Cellular Processes	Cellular community - prokaryotes	Quorum sensing	Quorum sensing	map02024	map02024	83.35	159	64.53	38.3	30.26	37.49	22.65	23.17	70.27	39.66
+map04140	Cellular Processes	Transport and catabolism	Autophagy - animal	Autophagy - animal	map04140	map04140	0	0	19.78	7.22	0	19.27	0	0	0	0
+map04138	Cellular Processes	Transport and catabolism	Autophagy - yeast	Autophagy - yeast	map04138	map04138	20.14	284.95	19.81	8.74	7.47	20.61	18.62	12.18	13.76	10.02
+map04148	Cellular Processes	Transport and catabolism	Efferocytosis	Efferocytosis	map04148	map04148	0	0	23.61	10.48	8.02	19.27	0	26.99	0	9.76
+map04144	Cellular Processes	Transport and catabolism	Endocytosis	Endocytosis	map04144	map04144	10.84	0	22.5	10.37	5.43	20.15	17.12	7.73	0	12.41
+map04142	Cellular Processes	Transport and catabolism	Lysosome	Lysosome	map04142	map04142	0	0	47.85	25.39	0	24.73	17.85	28.67	50.77	42.28
+map04137	Cellular Processes	Transport and catabolism	Mitophagy - animal	Mitophagy - animal	map04137	map04137	15.68	110.87	36.88	15.78	22.16	18.35	15.7	32.69	367.77	18.97
+map04139	Cellular Processes	Transport and catabolism	Mitophagy - yeast	Mitophagy - yeast	map04139	map04139	18.56	0	19.95	6.61	8	20.21	26	10.2	0	8.93
+map04146	Cellular Processes	Transport and catabolism	Peroxisome	Peroxisome	map04146	map04146	22.84	132.94	40.59	25.56	48.75	23.41	17.6	26.23	51.64	22.1
+map04145	Cellular Processes	Transport and catabolism	Phagosome	Phagosome	map04145	map04145	0	0	0	10.97	0	0	0	0	0	0
+map02010	Environmental Information Processing	Membrane transport	ABC transporters	ABC transporters	map02010	map02010	66.33	161.66	46.19	24.53	19.67	24.56	16.54	19.65	49.26	28.5
+map03070	Environmental Information Processing	Membrane transport	Bacterial secretion system	Bacterial secretion system	map03070	map03070	98.28	159.57	75.9	54.58	30.3	26.14	17.73	30.82	71.93	64.29
+map02060	Environmental Information Processing	Membrane transport	Phosphotransferase system (PTS)	Phosphotransferase system (PTS)	map02060	map02060	45.36	256.88	35.46	16.99	14.45	32.56	16.1	15.35	66.6	21.88
+map04152	Environmental Information Processing	Signal transduction	AMPK signaling pathway	AMPK signaling pathway	map04152	map04152	24.13	0	27.05	12.75	0	19.81	17.36	0	0	17.03
+map04371	Environmental Information Processing	Signal transduction	Apelin signaling pathway	Apelin signaling pathway	map04371	map04371	0	0	28.27	0	0	0	0	0	0	0
+map04020	Environmental Information Processing	Signal transduction	Calcium signaling pathway	Calcium signaling pathway	map04020	map04020	0	0	0	15.42	0	18.38	6.33	0	0	19.59
+map04068	Environmental Information Processing	Signal transduction	FoxO signaling pathway	FoxO signaling pathway	map04068	map04068	0	0	32.24	0	10.58	21.98	0	0	88.17	0
+map04341	Environmental Information Processing	Signal transduction	Hedgehog signaling pathway - fly	Hedgehog signaling pathway - fly	map04341	map04341	0	0	18.7	0	8.5	17.77	0	0	0	8.42
+map04340	Environmental Information Processing	Signal transduction	Hedgehog signaling pathway	Hedgehog signaling pathway	map04340	map04340	0	0	17.68	6.8	0	13.3	0	0	0	0
+map04391	Environmental Information Processing	Signal transduction	Hippo signaling pathway - fly	Hippo signaling pathway - fly	map04391	map04391	0	0	18.38	7.04	0	17.46	0	0	0	0
+map04392	Environmental Information Processing	Signal transduction	Hippo signaling pathway - multiple species	Hippo signaling pathway - multiple species	map04392	map04392	0	0	0	7.31	0	0	0	0	0	0
+map04390	Environmental Information Processing	Signal transduction	Hippo signaling pathway	Hippo signaling pathway	map04390	map04390	0	0	0	0	0	0	0	12.25	0	0
+map04013	Environmental Information Processing	Signal transduction	MAPK signaling pathway - fly	MAPK signaling pathway - fly	map04013	map04013	0	0	23.21	12.07	0	21.03	0	24.71	0	0
+map04016	Environmental Information Processing	Signal transduction	MAPK signaling pathway - plant	MAPK signaling pathway - plant	map04016	map04016	20.63	0	23.06	13.91	0	28.79	16.82	0	0	20.97
+map04011	Environmental Information Processing	Signal transduction	MAPK signaling pathway - yeast	MAPK signaling pathway - yeast	map04011	map04011	0	0	23.32	8.96	5.92	16.5	0	9.83	347.25	9.71
+map04010	Environmental Information Processing	Signal transduction	MAPK signaling pathway	MAPK signaling pathway	map04010	map04010	7.75	0	28.06	11.33	0	23.3	14.79	9.43	0	13.57
+map04150	Environmental Information Processing	Signal transduction	mTOR signaling pathway	mTOR signaling pathway	map04150	map04150	14.14	0	34.6	11.58	11.6	23.19	0	0	0	9.61
+map04330	Environmental Information Processing	Signal transduction	Notch signaling pathway	Notch signaling pathway	map04330	map04330	0	0	19.04	0	0	0	0	0	0	0
+map04070	Environmental Information Processing	Signal transduction	Phosphatidylinositol signaling system	Phosphatidylinositol signaling system	map04070	map04070	0	0	21.79	0	0	19.55	0	0	0	0
+map04151	Environmental Information Processing	Signal transduction	PI3K-Akt signaling pathway	PI3K-Akt signaling pathway	map04151	map04151	20.05	0	0	13.2	0	19.87	15.2	25.57	87.07	17
+map04075	Environmental Information Processing	Signal transduction	Plant hormone signal transduction	Plant hormone signal transduction	map04075	map04075	0	0	22.94	13.11	25.05	27.79	43.51	0	27.29	16.83
+map04014	Environmental Information Processing	Signal transduction	Ras signaling pathway	Ras signaling pathway	map04014	map04014	11.25	0	0	0	7.4	18.86	0	0	0	0
+map04071	Environmental Information Processing	Signal transduction	Sphingolipid signaling pathway	Sphingolipid signaling pathway	map04071	map04071	0	0	17.95	0	0	16.36	0	0	0	0
+map02020	Environmental Information Processing	Signal transduction	Two-component system	Two-component system	map02020	map02020	54.37	192.79	56.34	29.66	32.25	28.49	16.89	24.95	70.69	33.06
+map04310	Environmental Information Processing	Signal transduction	Wnt signaling pathway	Wnt signaling pathway	map04310	map04310	0	0	20.61	8.43	0	18.73	12.2	0	0	8.68
+map04514	Environmental Information Processing	Signaling molecules and interaction	Cell adhesion molecules	Cell adhesion molecules	map04514	map04514	10.33	11	21	9.3	0	28.5	5	0	0	5
+map04512	Environmental Information Processing	Signaling molecules and interaction	ECM-receptor interaction	ECM-receptor interaction	map04512	map04512	0	0	0	8.5	0	0	0	0	0	0
+map04080	Environmental Information Processing	Signaling molecules and interaction	Neuroactive ligand-receptor interaction	Neuroactive ligand-receptor interaction	map04080	map04080	0	0	31.02	0	0	30.94	0	0	0	23.32
+map03082	Genetic Information Processing	Chromosome	ATP-dependent chromatin remodeling	ATP-dependent chromatin remodeling	map03082	map03082	0	0	20.28	9.95	6.44	17.49	0	14.5	0	8.56
+map03083	Genetic Information Processing	Chromosome	Polycomb repressive complex	Polycomb repressive complex	map03083	map03083	0	0	20.77	10.23	0	17.12	9.33	10.5	0	0
+map03050	Genetic Information Processing	Folding, sorting and degradation	Proteasome	Proteasome	map03050	map03050	19.31	13.5	20.38	11.83	10.4	19.36	10.33	17.5	26.75	15.47
+map03060	Genetic Information Processing	Folding, sorting and degradation	Protein export	Protein export	map03060	map03060	55.03	213.72	51	38.14	49.04	31.36	22.44	36.68	56.07	36.74
+map04141	Genetic Information Processing	Folding, sorting and degradation	Protein processing in endoplasmic reticulum	Protein processing in endoplasmic reticulum	map04141	map04141	18.11	71.86	23.41	15	115.28	19.97	18.86	17.57	32.05	19.5
+map03018	Genetic Information Processing	Folding, sorting and degradation	RNA degradation	RNA degradation	map03018	map03018	87.52	149	49.12	31.7	37.76	22.3	19.61	39.25	54.87	45.91
+map04130	Genetic Information Processing	Folding, sorting and degradation	SNARE interactions in vesicular transport	SNARE interactions in vesicular transport	map04130	map04130	0	0	15.89	0	7	17	0	0	0	4.67
+map04122	Genetic Information Processing	Folding, sorting and degradation	Sulfur relay system	Sulfur relay system	map04122	map04122	47.44	216.23	45.9	34.35	41.28	21.53	15.32	44.77	90.97	41.73
+map04120	Genetic Information Processing	Folding, sorting and degradation	Ubiquitin mediated proteolysis	Ubiquitin mediated proteolysis	map04120	map04120	15	4	19.9	11.38	7.33	21.32	11.71	8.42	0	13.53
+map03250	Genetic Information Processing	Information processing in viruses	Viral life cycle - HIV-1	Viral life cycle - HIV-1	map03250	map03250	21.21	0	21.55	0	0	18.61	0	0	0	10.63
+map03240	Genetic Information Processing	Information processing in viruses	Viral replication	Viral replication	map03240	map03240	0	0	0	0	0	16.8	0	0	12.5	588
+map03258	Genetic Information Processing	Information processing in viruses	Virion - Bacteriophage lambda	Virion - Bacteriophage lambda	map03258	map03258	11.16	732.48	5	27.5	7.5	15.5	14.67	7	119.94	6
+map03266	Genetic Information Processing	Information processing in viruses	Virion - Herpesvirus	Virion - Herpesvirus	map03266	map03266	0	0	0	0	0	0	16	0	91	11
+map03410	Genetic Information Processing	Replication and repair	Base excision repair	Base excision repair	map03410	map03410	24.51	155.1	27.26	21.45	25.82	22.69	19.08	31.81	42.49	23.08
+map03030	Genetic Information Processing	Replication and repair	DNA replication	DNA replication	map03030	map03030	22.6	152.31	28	22.96	38.94	19.35	16.71	28.17	87.31	25.39
+map03460	Genetic Information Processing	Replication and repair	Fanconi anemia pathway	Fanconi anemia pathway	map03460	map03460	16.04	0	18.32	16.11	0	15.23	18.1	0	0	28.05
+map03440	Genetic Information Processing	Replication and repair	Homologous recombination	Homologous recombination	map03440	map03440	41.7	182.19	39.66	30.45	44.67	21	19.3	23.89	98.93	31.18
+map03430	Genetic Information Processing	Replication and repair	Mismatch repair	Mismatch repair	map03430	map03430	34.63	150.16	31.64	24.93	36.03	20.93	18.23	22.88	86.39	26.91
+map03450	Genetic Information Processing	Replication and repair	Non-homologous end-joining	Non-homologous end-joining	map03450	map03450	13.4	317	18.47	13.18	23.75	14.47	11.5	26.17	6.25	12.38
+map03420	Genetic Information Processing	Replication and repair	Nucleotide excision repair	Nucleotide excision repair	map03420	map03420	17.54	97.13	23.74	17.91	19.5	18.77	17.43	18.95	25.82	15.61
+map03022	Genetic Information Processing	Transcription	Basal transcription factors	Basal transcription factors	map03022	map03022	0	139.5	26.05	16.43	8.44	16.6	0	0	0	12.4
+map03020	Genetic Information Processing	Transcription	RNA polymerase	RNA polymerase	map03020	map03020	17.95	99.04	22.26	19.79	19.3	18.69	21.4	18.09	29.91	18.08
+map03040	Genetic Information Processing	Transcription	Spliceosome	Spliceosome	map03040	map03040	18.35	0	19.14	6.99	6.97	17.78	7.61	6.82	12	8.83
+map00970	Genetic Information Processing	Translation	Aminoacyl-tRNA biosynthesis	Aminoacyl-tRNA biosynthesis	map00970	map00970	35.81	118.25	41.83	25.72	41.11	24.65	21.68	30.93	41.56	28.77
+map03015	Genetic Information Processing	Translation	mRNA surveillance pathway	mRNA surveillance pathway	map03015	map03015	16.38	0	20.96	8.38	7.17	16.88	15.71	13.25	117	10.93
+map03013	Genetic Information Processing	Translation	Nucleocytoplasmic transport	Nucleocytoplasmic transport	map03013	map03013	0	10.33	19.02	7.78	7.2	16.87	10.19	0	0	9.63
+map03008	Genetic Information Processing	Translation	Ribosome biogenesis in eukaryotes	Ribosome biogenesis in eukaryotes	map03008	map03008	15.93	113.98	21.72	11.98	16.57	17.2	15.59	10.61	25.46	13.52
+map03010	Genetic Information Processing	Translation	Ribosome	Ribosome	map03010	map03010	49.04	226.29	62.4	32.94	95.33	40.74	26.37	44.97	75.06	34.79
+map05230	Human Diseases	Cancer: overview	Central carbon metabolism in cancer	Central carbon metabolism in cancer	map05230	map05230	0	0	25.76	0	0	0	0	0	0	0
+map05204	Human Diseases	Cancer: overview	Chemical carcinogenesis - DNA adducts	Chemical carcinogenesis - DNA adducts	map05204	map05204	0	164.37	13.4	0	10.22	15.32	0	0	0	0
+map05208	Human Diseases	Cancer: overview	Chemical carcinogenesis - reactive oxygen species	Chemical carcinogenesis - reactive oxygen species	map05208	map05208	30.95	170.7	19.83	25.71	0	23.24	15.22	25.35	42.13	18.54
+map05207	Human Diseases	Cancer: overview	Chemical carcinogenesis - receptor activation	Chemical carcinogenesis - receptor activation	map05207	map05207	0	0	0	0	0	16.49	0	0	0	0
+map05231	Human Diseases	Cancer: overview	Choline metabolism in cancer	Choline metabolism in cancer	map05231	map05231	0	0	0	13.06	0	17.83	18.88	0	0	16.93
+map05206	Human Diseases	Cancer: overview	MicroRNAs in cancer	MicroRNAs in cancer	map05206	map05206	0	0	22.73	0	0	20.52	0	0	0	12.83
+map05200	Human Diseases	Cancer: overview	Pathways in cancer	Pathways in cancer	map05200	map05200	0	0	0	0	0	19.21	0	0	0	0
+map05205	Human Diseases	Cancer: overview	Proteoglycans in cancer	Proteoglycans in cancer	map05205	map05205	19.59	0	24.94	22.98	0	0	0	14.24	0	11.24
+map05203	Human Diseases	Cancer: overview	Viral carcinogenesis	Viral carcinogenesis	map05203	map05203	14.45	0	19.69	14.35	0	18.23	22.75	0	0	17.21
+map05220	Human Diseases	Cancer: specific types	Chronic myeloid leukemia	Chronic myeloid leukemia	map05220	map05220	0	0	0	0	0	0	0	0	40.67	0
+map05226	Human Diseases	Cancer: specific types	Gastric cancer	Gastric cancer	map05226	map05226	0	0	20.68	0	0	17.74	0	10.89	0	0
+map05415	Human Diseases	Cardiovascular disease	Diabetic cardiomyopathy	Diabetic cardiomyopathy	map05415	map05415	0	0	26.24	0	0	23.02	14.85	0	0	0
+map05414	Human Diseases	Cardiovascular disease	Dilated cardiomyopathy	Dilated cardiomyopathy	map05414	map05414	19	0	0	0	0	0	0	0	0	0
+map05417	Human Diseases	Cardiovascular disease	Lipid and atherosclerosis	Lipid and atherosclerosis	map05417	map05417	0	0	21.62	0	0	20.34	0	0	0	0
+map05416	Human Diseases	Cardiovascular disease	Viral myocarditis	Viral myocarditis	map05416	map05416	0	0	0	0	4.5	14.57	0	0	0	0
+map01501	Human Diseases	Drug resistance: antimicrobial	beta-Lactam resistance	beta-Lactam resistance	map01501	map01501	21.46	143.72	33.02	19.87	28.17	20.58	16.31	22.03	78.46	24.72
+map01503	Human Diseases	Drug resistance: antimicrobial	Cationic antimicrobial peptide (CAMP) resistance	Cationic antimicrobial peptide (CAMP) resistance	map01503	map01503	38.09	183.41	37.47	24.92	25.41	19.28	17.67	30.04	73.09	26.24
+map01502	Human Diseases	Drug resistance: antimicrobial	Vancomycin resistance	Vancomycin resistance	map01502	map01502	28.59	85.47	39.74	22.35	31.23	40.17	19.05	25.19	29.49	31.56
+map01522	Human Diseases	Drug resistance: antineoplastic	Endocrine resistance	Endocrine resistance	map01522	map01522	0	0	18.77	0	0	17.94	0	0	0	7.71
+map01524	Human Diseases	Drug resistance: antineoplastic	Platinum drug resistance	Platinum drug resistance	map01524	map01524	0	0	15.33	9.9	0	16.22	18.99	0	0	20.02
+map04934	Human Diseases	Endocrine and metabolic disease	Cushing syndrome	Cushing syndrome	map04934	map04934	0	46.24	0	7.22	0	21.65	0	0	0	0
+map04931	Human Diseases	Endocrine and metabolic disease	Insulin resistance	Insulin resistance	map04931	map04931	28.86	0	0	0	0	20.04	17.88	0	77.03	23.02
+map04932	Human Diseases	Endocrine and metabolic disease	Non-alcoholic fatty liver disease	Non-alcoholic fatty liver disease	map04932	map04932	0	0	28.77	0	0	0	0	0	0	0
+map04940	Human Diseases	Endocrine and metabolic disease	Type I diabetes mellitus	Type I diabetes mellitus	map04940	map04940	0	0	33.65	15.9	0	0	15.53	0	0	20.58
+map05322	Human Diseases	Immune disease	Systemic lupus erythematosus	Systemic lupus erythematosus	map05322	map05322	25	0	27.22	10.42	0	28.22	10.5	11	25	0
+map05100	Human Diseases	Infectious disease: bacterial	Bacterial invasion of epithelial cells	Bacterial invasion of epithelial cells	map05100	map05100	16.3	164.18	27.42	14.87	32.74	16.8	15.8	16.26	52.53	13.54
+map05120	Human Diseases	Infectious disease: bacterial	Epithelial cell signaling in Helicobacter pylori infection	Epithelial cell signaling in Helicobacter pylori infection	map05120	map05120	33.67	54.51	30.99	25.25	20.6	25.64	21.57	15.39	49.42	40.32
+map05134	Human Diseases	Infectious disease: bacterial	Legionellosis	Legionellosis	map05134	map05134	69.93	135.76	56.22	56.76	28.1	23.14	15.03	20.84	65.48	63
+map05130	Human Diseases	Infectious disease: bacterial	Pathogenic Escherichia coli infection	Pathogenic Escherichia coli infection	map05130	map05130	0	0	32.05	0	0	19.69	0	0	0	0
+map05133	Human Diseases	Infectious disease: bacterial	Pertussis	Pertussis	map05133	map05133	22.83	124.75	50.17	19.74	156.25	17.64	12.56	31.21	52.94	29.18
+map05132	Human Diseases	Infectious disease: bacterial	Salmonella infection	Salmonella infection	map05132	map05132	52.24	92.8	30.13	15.89	0	20.62	20.79	19.46	51.21	17.39
+map05131	Human Diseases	Infectious disease: bacterial	Shigellosis	Shigellosis	map05131	map05131	0	222.7	0	20.41	8.92	18.99	17.48	0	0	14.64
+map05150	Human Diseases	Infectious disease: bacterial	Staphylococcus aureus infection	Staphylococcus aureus infection	map05150	map05150	22.82	15.12	16.75	15.47	10.21	18.89	13.56	10.81	11.85	18.64
+map05152	Human Diseases	Infectious disease: bacterial	Tuberculosis	Tuberculosis	map05152	map05152	27.64	0	24.12	14.37	0	20.1	22.3	16.91	0	18.37
+map05110	Human Diseases	Infectious disease: bacterial	Vibrio cholerae infection	Vibrio cholerae infection	map05110	map05110	12.19	469.38	33.84	14.54	5.5	26.89	25.37	7.1	13.21	16.32
+map05143	Human Diseases	Infectious disease: parasitic	African trypanosomiasis	African trypanosomiasis	map05143	map05143	51.81	73.97	61.76	13.81	10.28	11.92	33.61	36.33	140	0
+map05146	Human Diseases	Infectious disease: parasitic	Amoebiasis	Amoebiasis	map05146	map05146	24.03	77.34	24.24	25.66	29.25	17.95	18.44	26.26	36.2	13.46
+map05142	Human Diseases	Infectious disease: parasitic	Chagas disease	Chagas disease	map05142	map05142	0	0	0	0	0	0	0	0	0	13.59
+map05160	Human Diseases	Infectious disease: viral	Hepatitis C	Hepatitis C	map05160	map05160	0	0	15.16	7.17	0	15.25	14.36	0	40.33	14.15
+map05168	Human Diseases	Infectious disease: viral	Herpes simplex virus 1 infection	Herpes simplex virus 1 infection	map05168	map05168	0	9.9	19.28	10.25	10	22.05	12.75	0	0	15.61
+map05170	Human Diseases	Infectious disease: viral	Human immunodeficiency virus 1 infection	Human immunodeficiency virus 1 infection	map05170	map05170	0	0	0	9.06	6.2	0	0	0	0	0
+map05165	Human Diseases	Infectious disease: viral	Human papillomavirus infection	Human papillomavirus infection	map05165	map05165	0	0	24.17	9.19	0	19.66	0	12.36	0	0
+map05166	Human Diseases	Infectious disease: viral	Human T-cell leukemia virus 1 infection	Human T-cell leukemia virus 1 infection	map05166	map05166	0	0	0	0	0	0	0	0	0	13.96
+map05164	Human Diseases	Infectious disease: viral	Influenza A	Influenza A	map05164	map05164	0	0	0	9.7	0	19.86	0	0	0	0
+map05167	Human Diseases	Infectious disease: viral	Kaposi sarcoma-associated herpesvirus infection	Kaposi sarcoma-associated herpesvirus infection	map05167	map05167	0	0	0	0	0	18.87	0	0	0	0
+map05162	Human Diseases	Infectious disease: viral	Measles	Measles	map05162	map05162	0	0	22.28	10.48	0	16.47	0	0	0	17.06
+map05010	Human Diseases	Neurodegenerative disease	Alzheimer disease	Alzheimer disease	map05010	map05010	0	152.26	24.79	19.39	0	20.3	0	15.77	0	0
+map05014	Human Diseases	Neurodegenerative disease	Amyotrophic lateral sclerosis	Amyotrophic lateral sclerosis	map05014	map05014	0	0	21.72	0	0	21.42	12.92	19.78	115.14	15.8
+map05012	Human Diseases	Neurodegenerative disease	Parkinson disease	Parkinson disease	map05012	map05012	21.05	0	0	0	13.84	0	14.04	0	31.32	19.29
+map05022	Human Diseases	Neurodegenerative disease	Pathways of neurodegeneration - multiple diseases	Pathways of neurodegeneration - multiple diseases	map05022	map05022	0	0	23.82	0	0	20.75	0	0	0	0
+map05020	Human Diseases	Neurodegenerative disease	Prion disease	Prion disease	map05020	map05020	20.82	0	19.83	20.48	9.8	20.92	0	16.05	28.89	17.83
+map05017	Human Diseases	Neurodegenerative disease	Spinocerebellar ataxia	Spinocerebellar ataxia	map05017	map05017	21.96	42.69	19.18	14.13	14.19	18.96	12.98	15.15	166.94	23.1
+map05034	Human Diseases	Substance dependence	Alcoholism	Alcoholism	map05034	map05034	0	0	27.49	10.05	8.6	0	10.67	0	0	0
+map00250	Metabolism	Amino acid metabolism	Alanine, aspartate and glutamate metabolism	Alanine, aspartate and glutamate metabolism	map00250	map00250	42.79	180.77	49.43	29.25	49.1	26.63	19.77	29.72	56.19	31.72
+map00330	Metabolism	Amino acid metabolism	Arginine and proline metabolism	Arginine and proline metabolism	map00330	map00330	30.93	155.2	45.94	27.84	56.27	23.45	14.85	37.59	50.64	29.84
+map00220	Metabolism	Amino acid metabolism	Arginine biosynthesis	Arginine biosynthesis	map00220	map00220	59.91	189.73	53.35	33.68	37.74	29.54	16.62	31.3	57.53	33.58
+map00270	Metabolism	Amino acid metabolism	Cysteine and methionine metabolism	Cysteine and methionine metabolism	map00270	map00270	39.77	141.71	44.55	26.96	41	24.43	17.55	0	42.04	28.75
+map00260	Metabolism	Amino acid metabolism	Glycine, serine and threonine metabolism	Glycine, serine and threonine metabolism	map00260	map00260	38.8	150.78	39.32	25.14	0	25.41	17.15	28.12	61.02	29.04
+map00340	Metabolism	Amino acid metabolism	Histidine metabolism	Histidine metabolism	map00340	map00340	39.57	172.93	44.45	31.46	38.95	31.94	18.91	39.14	35.18	36.9
+map00300	Metabolism	Amino acid metabolism	Lysine biosynthesis	Lysine biosynthesis	map00300	map00300	41.66	151.96	48.08	24.2	43.94	27.51	17.97	32.89	51.11	29.01
+map00360	Metabolism	Amino acid metabolism	Phenylalanine metabolism	Phenylalanine metabolism	map00360	map00360	39.58	106.49	0	19.19	0	20.28	0	0	105.09	18.64
+map00400	Metabolism	Amino acid metabolism	Phenylalanine, tyrosine and tryptophan biosynthesis	Phenylalanine, tyrosine and tryptophan biosynthesis	map00400	map00400	42.53	133.45	52.21	27.21	47.13	24.72	17.78	35.32	49.87	28.14
+map00350	Metabolism	Amino acid metabolism	Tyrosine metabolism	Tyrosine metabolism	map00350	map00350	37.68	121.9	40.44	20.49	17.97	24.7	12.03	15.14	75.54	18.93
+map00290	Metabolism	Amino acid metabolism	Valine, leucine and isoleucine biosynthesis	Valine, leucine and isoleucine biosynthesis	map00290	map00290	37.85	174.17	53.14	33.68	57.04	33.22	18.83	46.05	71.86	39.32
+map00280	Metabolism	Amino acid metabolism	Valine, leucine and isoleucine degradation	Valine, leucine and isoleucine degradation	map00280	map00280	24.81	0	23.24	19.18	0	21.2	17.56	0	0	16.62
+map00261	Metabolism	Biosynthesis of other secondary metabolites	Monobactam biosynthesis	Monobactam biosynthesis	map00261	map00261	27.43	0	51.88	0	0	0	0	0	0	43
+map00521	Metabolism	Biosynthesis of other secondary metabolites	Streptomycin biosynthesis	Streptomycin biosynthesis	map00521	map00521	37.97	153.99	55.97	31.44	0	28.35	20.87	41.54	60.69	42.95
+map00520	Metabolism	Carbohydrate metabolism	Amino sugar and nucleotide sugar metabolism	Amino sugar and nucleotide sugar metabolism	map00520	map00520	33.75	162.23	42.46	26.83	37.12	28.57	17.23	30.9	42.21	32.03
+map00650	Metabolism	Carbohydrate metabolism	Butanoate metabolism	Butanoate metabolism	map00650	map00650	68.47	181.01	47.67	31.68	38.54	25.27	17.13	31.3	72.18	37.77
+map00660	Metabolism	Carbohydrate metabolism	C5-Branched dibasic acid metabolism	C5-Branched dibasic acid metabolism	map00660	map00660	39.13	126.77	44.93	30.3	39.04	24.5	14.79	0	38.68	29.48
+map00020	Metabolism	Carbohydrate metabolism	Citrate cycle (TCA cycle)	Citrate cycle (TCA cycle)	map00020	map00020	108.71	161.33	69.21	41.08	63.28	26	18.41	39.31	65.4	42.62
+map00051	Metabolism	Carbohydrate metabolism	Fructose and mannose metabolism	Fructose and mannose metabolism	map00051	map00051	36.42	229.3	48.99	26.44	65.71	24.7	17.1	35.56	73.57	34.27
+map00052	Metabolism	Carbohydrate metabolism	Galactose metabolism	Galactose metabolism	map00052	map00052	42.5	265.4	40.62	23.25	28.87	32.04	15.39	21.32	76.55	23.9
+map00010	Metabolism	Carbohydrate metabolism	Glycolysis / Gluconeogenesis	Glycolysis / Gluconeogenesis	map00010	map00010	39.81	163.6	37.27	24.53	39.22	25.69	17.98	27.13	56.38	29.65
+map00630	Metabolism	Carbohydrate metabolism	Glyoxylate and dicarboxylate metabolism	Glyoxylate and dicarboxylate metabolism	map00630	map00630	51.44	241.33	39.07	31.61	36.22	24.37	16.58	26.15	59.11	37.72
+map00562	Metabolism	Carbohydrate metabolism	Inositol phosphate metabolism	Inositol phosphate metabolism	map00562	map00562	0	0	0	0	0	20.28	0	0	0	0
+map00040	Metabolism	Carbohydrate metabolism	Pentose and glucuronate interconversions	Pentose and glucuronate interconversions	map00040	map00040	26.54	196.75	43.59	24.62	66.86	28	15.5	34.16	53.69	27.06
+map00030	Metabolism	Carbohydrate metabolism	Pentose phosphate pathway	Pentose phosphate pathway	map00030	map00030	42.26	197.19	39.72	23.8	0	24.32	17.59	0	59.25	25.6
+map00640	Metabolism	Carbohydrate metabolism	Propanoate metabolism	Propanoate metabolism	map00640	map00640	39.56	229.09	33.77	22.63	26.13	22.06	16.75	19.2	61.47	27.32
+map00620	Metabolism	Carbohydrate metabolism	Pyruvate metabolism	Pyruvate metabolism	map00620	map00620	62.36	177.94	44.01	28.13	33.68	24.42	17.13	28.47	66.6	31.46
+map00500	Metabolism	Carbohydrate metabolism	Starch and sucrose metabolism	Starch and sucrose metabolism	map00500	map00500	31.84	154.63	41.9	23.27	41.69	27.56	18.01	32.94	45.09	30.38
+map00710	Metabolism	Energy metabolism	Carbon fixation by Calvin cycle	Carbon fixation by Calvin cycle	map00710	map00710	65.89	148.89	50.52	31.55	48.46	25.46	18.59	32.07	60.11	41.76
+map00680	Metabolism	Energy metabolism	Methane metabolism	Methane metabolism	map00680	map00680	33.61	0	0	29.09	0	0	0	0	0	23.8
+map00910	Metabolism	Energy metabolism	Nitrogen metabolism	Nitrogen metabolism	map00910	map00910	52.03	133.58	29.1	26.57	29.67	20.1	15.66	21.45	55.27	28.92
+map00720	Metabolism	Energy metabolism	Other carbon fixation pathways	Other carbon fixation pathways	map00720	map00720	92.04	0	71.03	38.86	0	25.7	18.33	34.01	60.27	42.42
+map00190	Metabolism	Energy metabolism	Oxidative phosphorylation	Oxidative phosphorylation	map00190	map00190	73.58	191.28	66.41	39.5	93.08	28.54	20.84	49.01	79.1	45.93
+map00920	Metabolism	Energy metabolism	Sulfur metabolism	Sulfur metabolism	map00920	map00920	20.74	179.59	0	20.07	0	21.04	16.3	0	0	20.96
+map01210	Metabolism	Global and overview maps	2-Oxocarboxylic acid metabolism	2-Oxocarboxylic acid metabolism	map01210	map01210	49.14	0	54.84	30.6	48.31	25.87	18.86	0	53.02	31
+map01230	Metabolism	Global and overview maps	Biosynthesis of amino acids	Biosynthesis of amino acids	map01230	map01230	42.35	161.39	50.76	29.51	54.47	28	18.82	36.7	50.75	33.63
+map01240	Metabolism	Global and overview maps	Biosynthesis of cofactors	Biosynthesis of cofactors	map01240	map01240	44.05	160.69	53.88	30.3	49.5	27.16	19.57	34.45	65.17	33.14
+map01250	Metabolism	Global and overview maps	Biosynthesis of nucleotide sugars	Biosynthesis of nucleotide sugars	map01250	map01250	0	133.18	48.24	0	0	0	0	0	0	0
+map01110	Metabolism	Global and overview maps	Biosynthesis of secondary metabolites	Biosynthesis of secondary metabolites	map01110	map01110	45.97	178.35	48.37	29.02	52.38	25.73	18.2	32.71	62.73	32.79
+map01200	Metabolism	Global and overview maps	Carbon metabolism	Carbon metabolism	map01200	map01200	53.93	0	47.67	30.85	0	25.44	17.46	0	0	33.75
+map01212	Metabolism	Global and overview maps	Fatty acid metabolism	Fatty acid metabolism	map01212	map01212	0	0	39.15	0	0	0	0	0	0	0
+map01100	Metabolism	Global and overview maps	Metabolic pathways	Metabolic pathways	map01100	map01100	39.82	178.06	44.13	27.14	50.96	24.97	17.52	30.65	63.44	30.91
+map01120	Metabolism	Global and overview maps	Microbial metabolism in diverse environments	Microbial metabolism in diverse environments	map01120	map01120	40.34	180.15	39.1	26.27	29.61	22.73	16.68	23.63	66.92	27.06
+map01232	Metabolism	Global and overview maps	Nucleotide metabolism	Nucleotide metabolism	map01232	map01232	34.39	207.44	42.82	26.42	43.89	27.78	19.92	27.41	63.99	29.26
+map00572	Metabolism	Glycan biosynthesis and metabolism	Arabinogalactan biosynthesis - Mycobacterium	Arabinogalactan biosynthesis - Mycobacterium	map00572	map00572	20.16	0	24.35	0	0	0	0	0	0	0
+map00543	Metabolism	Glycan biosynthesis and metabolism	Exopolysaccharide biosynthesis	Exopolysaccharide biosynthesis	map00543	map00543	27.56	230.64	39.73	23.57	31.27	26	17.38	25.04	80.1	33.71
+map00533	Metabolism	Glycan biosynthesis and metabolism	Glycosaminoglycan biosynthesis - keratan sulfate	Glycosaminoglycan biosynthesis - keratan sulfate	map00533	map00533	0	0	0	0	0	18.17	0	0	0	0
+map00531	Metabolism	Glycan biosynthesis and metabolism	Glycosaminoglycan degradation	Glycosaminoglycan degradation	map00531	map00531	289.69	0	113.69	0	0	22.94	0	0	0	110.69
+map00571	Metabolism	Glycan biosynthesis and metabolism	Lipoarabinomannan (LAM) biosynthesis	Lipoarabinomannan (LAM) biosynthesis	map00571	map00571	0	0	0	21.83	69.54	0	0	36.6	38.89	0
+map00540	Metabolism	Glycan biosynthesis and metabolism	Lipopolysaccharide biosynthesis	Lipopolysaccharide biosynthesis	map00540	map00540	58.99	187.55	64.82	41.07	58.04	23.83	16.24	49.04	77.73	44.91
+map00541	Metabolism	Glycan biosynthesis and metabolism	O-Antigen nucleotide sugar biosynthesis	O-Antigen nucleotide sugar biosynthesis	map00541	map00541	45.62	0	0	0	0	0	0	0	0	0
+map00542	Metabolism	Glycan biosynthesis and metabolism	O-Antigen repeat unit biosynthesis	O-Antigen repeat unit biosynthesis	map00542	map00542	43.91	0	20.42	17.29	0	14.93	13.61	28.16	17.37	12.01
+map00511	Metabolism	Glycan biosynthesis and metabolism	Other glycan degradation	Other glycan degradation	map00511	map00511	26.05	157.96	36.24	22.56	31.94	25.02	16.95	30.55	63.01	28.62
+map00514	Metabolism	Glycan biosynthesis and metabolism	Other types of O-glycan biosynthesis	Other types of O-glycan biosynthesis	map00514	map00514	0	0	20.29	0	7.79	0	12.38	0	0	0
+map00550	Metabolism	Glycan biosynthesis and metabolism	Peptidoglycan biosynthesis	Peptidoglycan biosynthesis	map00550	map00550	26.41	96.69	36.07	22.4	39.69	25.58	18.24	24.29	35.64	25.67
+map00552	Metabolism	Glycan biosynthesis and metabolism	Teichoic acid biosynthesis	Teichoic acid biosynthesis	map00552	map00552	34.42	51.19	55.67	22.77	33.62	37.59	16.04	25.31	36.15	32.87
+map00590	Metabolism	Lipid metabolism	Arachidonic acid metabolism	Arachidonic acid metabolism	map00590	map00590	0	182.33	16.97	9.67	11	20.69	19.84	0	129.62	39.5
+map01040	Metabolism	Lipid metabolism	Biosynthesis of unsaturated fatty acids	Biosynthesis of unsaturated fatty acids	map01040	map01040	155.07	354.92	65.79	43.61	12.53	14.53	18.56	8.88	74.08	24.07
+map00061	Metabolism	Lipid metabolism	Fatty acid biosynthesis	Fatty acid biosynthesis	map00061	map00061	56.38	148.14	50.6	41.36	54.89	26.9	15.73	0	58.03	64.9
+map00071	Metabolism	Lipid metabolism	Fatty acid degradation	Fatty acid degradation	map00071	map00071	22.54	201.03	25.1	18.22	16.2	20.3	16.85	17.06	79.58	19.61
+map00561	Metabolism	Lipid metabolism	Glycerolipid metabolism	Glycerolipid metabolism	map00561	map00561	0	149.27	0	22.63	0	23.42	18.12	23.59	41.93	30.15
+map00564	Metabolism	Lipid metabolism	Glycerophospholipid metabolism	Glycerophospholipid metabolism	map00564	map00564	53.05	158.38	39.6	29.54	36.8	24.64	22.41	25.71	67.56	29.87
+map00074	Metabolism	Lipid metabolism	Mycolic acid biosynthesis	Mycolic acid biosynthesis	map00074	map00074	27.46	136.66	28.95	22.43	0	22.46	12.07	0	0	0
+map00121	Metabolism	Lipid metabolism	Secondary bile acid biosynthesis	Secondary bile acid biosynthesis	map00121	map00121	25.59	227.32	87.47	29.41	44.83	35.07	23.24	31.85	48.39	31.9
+map00780	Metabolism	Metabolism of cofactors and vitamins	Biotin metabolism	Biotin metabolism	map00780	map00780	65.76	166.53	59.03	45.34	44.31	26.85	21.16	38.62	57.97	40.14
+map00790	Metabolism	Metabolism of cofactors and vitamins	Folate biosynthesis	Folate biosynthesis	map00790	map00790	44.34	244.6	53.69	32.62	0	28.81	21.04	32.97	73.04	32.45
+map00785	Metabolism	Metabolism of cofactors and vitamins	Lipoic acid metabolism	Lipoic acid metabolism	map00785	map00785	23.66	152.33	26.3	18.07	14.88	19.83	17.32	16.21	35.9	18.5
+map00760	Metabolism	Metabolism of cofactors and vitamins	Nicotinate and nicotinamide metabolism	Nicotinate and nicotinamide metabolism	map00760	map00760	0	0	41.5	29.13	0	26	0	0	0	0
+map00670	Metabolism	Metabolism of cofactors and vitamins	One carbon pool by folate	One carbon pool by folate	map00670	map00670	33.14	0	0	30.16	0	27.37	19.72	0	0	0
+map00770	Metabolism	Metabolism of cofactors and vitamins	Pantothenate and CoA biosynthesis	Pantothenate and CoA biosynthesis	map00770	map00770	53.19	170.27	51.92	26.5	57.61	28.42	19.29	33.47	59.47	32.95
+map00860	Metabolism	Metabolism of cofactors and vitamins	Porphyrin metabolism	Porphyrin metabolism	map00860	map00860	28.63	154.17	35.1	21.92	19.96	26.25	16.77	23.85	51.6	23.07
+map00830	Metabolism	Metabolism of cofactors and vitamins	Retinol metabolism	Retinol metabolism	map00830	map00830	15.49	0	19.17	11.03	13.86	20.55	10.53	10.9	58.47	15.76
+map00740	Metabolism	Metabolism of cofactors and vitamins	Riboflavin metabolism	Riboflavin metabolism	map00740	map00740	112.96	225.87	108.09	42.47	0	30.27	18.96	0	107.83	54.74
+map00730	Metabolism	Metabolism of cofactors and vitamins	Thiamine metabolism	Thiamine metabolism	map00730	map00730	44.64	156.08	46.3	26.34	54.45	27.69	20.13	34.15	59.73	33.4
+map00130	Metabolism	Metabolism of cofactors and vitamins	Ubiquinone and other terpenoid-quinone biosynthesis	Ubiquinone and other terpenoid-quinone biosynthesis	map00130	map00130	43.81	0	0	30.62	41.86	21.38	16.55	0	0	33.51
+map00750	Metabolism	Metabolism of cofactors and vitamins	Vitamin B6 metabolism	Vitamin B6 metabolism	map00750	map00750	0	0	0	40.37	0	30.91	0	0	0	0
+map00410	Metabolism	Metabolism of other amino acids	beta-Alanine metabolism	beta-Alanine metabolism	map00410	map00410	27.29	0	30.31	20.69	0	23.64	15.9	0	56.15	22.08
+map00470	Metabolism	Metabolism of other amino acids	D-Amino acid metabolism	D-Amino acid metabolism	map00470	map00470	28.33	103.75	32.1	20.32	26.48	21.72	19.46	21.38	44.67	17.67
+map00440	Metabolism	Metabolism of other amino acids	Phosphonate and phosphinate metabolism	Phosphonate and phosphinate metabolism	map00440	map00440	33.89	153.28	23.59	20.17	26.7	21.11	13.45	21.03	88.49	22.14
+map00450	Metabolism	Metabolism of other amino acids	Selenocompound metabolism	Selenocompound metabolism	map00450	map00450	28.26	294.23	34.08	23.5	34.26	23.97	19.6	30.2	66.43	27.41
+map00430	Metabolism	Metabolism of other amino acids	Taurine and hypotaurine metabolism	Taurine and hypotaurine metabolism	map00430	map00430	28.25	198.81	41.38	24.23	52.99	31.41	17.8	33.5	55.13	34
+map01051	Metabolism	Metabolism of terpenoids and polyketides	Biosynthesis of ansamycins	Biosynthesis of ansamycins	map01051	map01051	0	0	16.64	12.85	0	0	0	19.21	0	0
+map01053	Metabolism	Metabolism of terpenoids and polyketides	Biosynthesis of siderophore group nonribosomal peptides	Biosynthesis of siderophore group nonribosomal peptides	map01053	map01053	14.57	425.24	26.55	20.79	28.19	18.8	14.57	35.17	70.59	18.77
+map01055	Metabolism	Metabolism of terpenoids and polyketides	Biosynthesis of vancomycin group antibiotics	Biosynthesis of vancomycin group antibiotics	map01055	map01055	0	0	0	0	0	0	0	0	28.6	0
+map00981	Metabolism	Metabolism of terpenoids and polyketides	Insect hormone biosynthesis	Insect hormone biosynthesis	map00981	map00981	12.58	51.05	26.38	11.92	0	19.8	10.19	15.38	0	0
+map01054	Metabolism	Metabolism of terpenoids and polyketides	Nonribosomal peptide structures	Nonribosomal peptide structures	map01054	map01054	139.16	327.55	7.88	129.25	0	13.67	14.02	10.43	23.1	46.25
+map00907	Metabolism	Metabolism of terpenoids and polyketides	Pinene, camphor and geraniol degradation	Pinene, camphor and geraniol degradation	map00907	map00907	17.32	300.72	10.94	13.74	0	12.81	18.76	0	0	14.38
+map00900	Metabolism	Metabolism of terpenoids and polyketides	Terpenoid backbone biosynthesis	Terpenoid backbone biosynthesis	map00900	map00900	26.21	0	33.47	22.54	0	21.9	17.49	28.14	0	23.74
+map01052	Metabolism	Metabolism of terpenoids and polyketides	Type I polyketide structures	Type I polyketide structures	map01052	map01052	0	31	0	0	8	0	0	0	0	10.33
+map00230	Metabolism	Nucleotide metabolism	Purine metabolism	Purine metabolism	map00230	map00230	49.35	0	43.95	28.44	0	27.59	0	0	0	31.2
+map00240	Metabolism	Nucleotide metabolism	Pyrimidine metabolism	Pyrimidine metabolism	map00240	map00240	29.02	213.45	42.22	24.72	49.24	27.8	20.54	27.46	64.68	29.58
+map00791	Metabolism	Xenobiotics biodegradation and metabolism	Atrazine degradation	Atrazine degradation	map00791	map00791	117.08	76.01	47.48	37.91	8.38	32.33	10.85	0	0	48.26
+map00363	Metabolism	Xenobiotics biodegradation and metabolism	Bisphenol degradation	Bisphenol degradation	map00363	map00363	46	0	0	0	0	20	0	0	26	36
+map00930	Metabolism	Xenobiotics biodegradation and metabolism	Caprolactam degradation	Caprolactam degradation	map00930	map00930	0	0	0	0	0	0	12.82	0	0	18.02
+map00983	Metabolism	Xenobiotics biodegradation and metabolism	Drug metabolism - other enzymes	Drug metabolism - other enzymes	map00983	map00983	27.23	187.55	45.05	25.8	60.37	29.15	18	33.25	50.52	34.61
+map00364	Metabolism	Xenobiotics biodegradation and metabolism	Fluorobenzoate degradation	Fluorobenzoate degradation	map00364	map00364	0	112.58	0	0	0	0	0	0	0	0
+map00365	Metabolism	Xenobiotics biodegradation and metabolism	Furfural degradation	Furfural degradation	map00365	map00365	0	0	0	0	0	14.25	0	0	0	6
+map00980	Metabolism	Xenobiotics biodegradation and metabolism	Metabolism of xenobiotics by cytochrome P450	Metabolism of xenobiotics by cytochrome P450	map00980	map00980	12.25	0	24.36	15.7	0	15.18	0	9.78	61.8	0
+map00633	Metabolism	Xenobiotics biodegradation and metabolism	Nitrotoluene degradation	Nitrotoluene degradation	map00633	map00633	72.91	115.63	54.27	28.96	11.6	23.26	16.87	0	64.01	30.52
+map04213	Organismal Systems	Aging	Longevity regulating pathway - multiple species	Longevity regulating pathway - multiple species	map04213	map04213	20.39	116.51	39.35	20.32	25.44	23.16	19.6	21.16	87.39	18.3
+map04212	Organismal Systems	Aging	Longevity regulating pathway - worm	Longevity regulating pathway - worm	map04212	map04212	0	0	0	20.17	0	21.62	19.73	0	59.98	0
+map04260	Organismal Systems	Circulatory system	Cardiac muscle contraction	Cardiac muscle contraction	map04260	map04260	0	0	0	0	0	21.9	0	0	0	0
+map04270	Organismal Systems	Circulatory system	Vascular smooth muscle contraction	Vascular smooth muscle contraction	map04270	map04270	0	0	21.9	0	0	0	0	0	0	0
+map04360	Organismal Systems	Development and regeneration	Axon guidance	Axon guidance	map04360	map04360	13.5	0	28.01	30.83	0	15.82	0	0	0	10.15
+map04361	Organismal Systems	Development and regeneration	Axon regeneration	Axon regeneration	map04361	map04361	0	0	35.33	11.83	8.78	24.29	17.76	17.27	71.02	11.16
+map04320	Organismal Systems	Development and regeneration	Dorso-ventral axis formation	Dorso-ventral axis formation	map04320	map04320	0	0	18.25	5.1	0	19.43	12.33	0	0	8.25
+map04976	Organismal Systems	Digestive system	Bile secretion	Bile secretion	map04976	map04976	0	0	23.75	0	0	0	0	0	0	0
+map04973	Organismal Systems	Digestive system	Carbohydrate digestion and absorption	Carbohydrate digestion and absorption	map04973	map04973	0	0	25.93	14.83	0	0	0	0	0	0
+map04979	Organismal Systems	Digestive system	Cholesterol metabolism	Cholesterol metabolism	map04979	map04979	19.39	0	19.55	0	0	18.08	0	13.38	0	12.66
+map04980	Organismal Systems	Digestive system	Cobalamin transport and metabolism	Cobalamin transport and metabolism	map04980	map04980	28.67	144.45	36.58	23.72	23.69	24.26	21.15	24.89	34.48	29.37
+map04975	Organismal Systems	Digestive system	Fat digestion and absorption	Fat digestion and absorption	map04975	map04975	0	0	0	0	0	0	0	14.15	0	0
+map04971	Organismal Systems	Digestive system	Gastric acid secretion	Gastric acid secretion	map04971	map04971	0	0	0	0	0	20.15	0	0	0	0
+map04978	Organismal Systems	Digestive system	Mineral absorption	Mineral absorption	map04978	map04978	23.13	60.75	46.82	20.58	18.81	20.96	12.23	16.42	39.65	16.95
+map04972	Organismal Systems	Digestive system	Pancreatic secretion	Pancreatic secretion	map04972	map04972	0	0	0	16.21	0	0	0	0	0	0
+map04974	Organismal Systems	Digestive system	Protein digestion and absorption	Protein digestion and absorption	map04974	map04974	27.14	49.79	49.72	20.11	37.97	15	15.18	23.64	60.94	21.89
+map04970	Organismal Systems	Digestive system	Salivary secretion	Salivary secretion	map04970	map04970	0	0	32.69	0	0	0	0	0	0	0
+map04977	Organismal Systems	Digestive system	Vitamin digestion and absorption	Vitamin digestion and absorption	map04977	map04977	12.75	0	0	0	0	18.83	26	0	0	0
+map04925	Organismal Systems	Endocrine system	Aldosterone synthesis and secretion	Aldosterone synthesis and secretion	map04925	map04925	0	0	27.15	0	0	0	0	0	0	0
+map04915	Organismal Systems	Endocrine system	Estrogen signaling pathway	Estrogen signaling pathway	map04915	map04915	0	0	23.04	13.18	0	0	0	0	35.71	18.05
+map04922	Organismal Systems	Endocrine system	Glucagon signaling pathway	Glucagon signaling pathway	map04922	map04922	0	0	26.81	0	0	22.57	0	0	0	20.44
+map04935	Organismal Systems	Endocrine system	Growth hormone synthesis, secretion and action	Growth hormone synthesis, secretion and action	map04935	map04935	0	0	0	0	0	20.66	0	0	0	0
+map04910	Organismal Systems	Endocrine system	Insulin signaling pathway	Insulin signaling pathway	map04910	map04910	15.52	145.25	31.49	15.2	30.58	20.42	17.65	21.39	63.08	16.45
+map04921	Organismal Systems	Endocrine system	Oxytocin signaling pathway	Oxytocin signaling pathway	map04921	map04921	0	0	0	0	6.5	0	0	0	0	0
+map04928	Organismal Systems	Endocrine system	Parathyroid hormone synthesis, secretion and action	Parathyroid hormone synthesis, secretion and action	map04928	map04928	0	0	26.52	8.38	0	21.39	11.67	0	0	13.38
+map03320	Organismal Systems	Endocrine system	PPAR signaling pathway	PPAR signaling pathway	map03320	map03320	0	0	32.92	0	0	26.2	0	0	0	25.11
+map04914	Organismal Systems	Endocrine system	Progesterone-mediated oocyte maturation	Progesterone-mediated oocyte maturation	map04914	map04914	0	0	18.73	8.78	0	17.8	16.98	0	0	0
+map04614	Organismal Systems	Endocrine system	Renin-angiotensin system	Renin-angiotensin system	map04614	map04614	62.5	49.6	81.97	18.94	8.37	12.37	22.88	18.38	32.22	24.82
+map04919	Organismal Systems	Endocrine system	Thyroid hormone signaling pathway	Thyroid hormone signaling pathway	map04919	map04919	0	0	0	0	0	19.76	14.64	0	0	0
+map04918	Organismal Systems	Endocrine system	Thyroid hormone synthesis	Thyroid hormone synthesis	map04918	map04918	0	0	0	0	0	25.45	0	0	0	0
+map04626	Organismal Systems	Environmental adaptation	Plant-pathogen interaction	Plant-pathogen interaction	map04626	map04626	95.03	149.26	47.4	23.95	46.7	25.99	18.47	35.08	49.24	34.57
+map04714	Organismal Systems	Environmental adaptation	Thermogenesis	Thermogenesis	map04714	map04714	0	0	21.12	32.36	13.76	24.41	0	0	0	11.04
+map04966	Organismal Systems	Excretory system	Collecting duct acid secretion	Collecting duct acid secretion	map04966	map04966	0	0	0	0	0	0	31.67	0	0	0
+map04962	Organismal Systems	Excretory system	Vasopressin-regulated water reabsorption	Vasopressin-regulated water reabsorption	map04962	map04962	0	0	0	0	9.5	0	0	0	0	8.91
+map04612	Organismal Systems	Immune system	Antigen processing and presentation	Antigen processing and presentation	map04612	map04612	14.95	0	21.81	10.09	0	21.82	0	9.66	0	12.62
+map04062	Organismal Systems	Immune system	Chemokine signaling pathway	Chemokine signaling pathway	map04062	map04062	0	0	14.53	0	0	0	0	0	0	0
+map04610	Organismal Systems	Immune system	Complement and coagulation cascades	Complement and coagulation cascades	map04610	map04610	77.67	0	155	63.33	0	33	112	0	0	23
+map04623	Organismal Systems	Immune system	Cytosolic DNA-sensing pathway	Cytosolic DNA-sensing pathway	map04623	map04623	0	0	0	17.1	0	0	10.67	0	0	7.75
+map04657	Organismal Systems	Immune system	IL-17 signaling pathway	IL-17 signaling pathway	map04657	map04657	0	0	18.1	9.82	0	0	0	0	0	0
+map04613	Organismal Systems	Immune system	Neutrophil extracellular trap formation	Neutrophil extracellular trap formation	map04613	map04613	0	0	19.67	0	10.75	20.87	0	0	0	0
+map04621	Organismal Systems	Immune system	NOD-like receptor signaling pathway	NOD-like receptor signaling pathway	map04621	map04621	0	0	22.69	18.87	0	22.13	0	0	0	0
+map04624	Organismal Systems	Immune system	Toll and Imd signaling pathway	Toll and Imd signaling pathway	map04624	map04624	16	4	18.97	31.81	0	15.81	16	15.38	0	16.14
+map04620	Organismal Systems	Immune system	Toll-like receptor signaling pathway	Toll-like receptor signaling pathway	map04620	map04620	0	0	27.95	0	0	0	0	0	0	0
+map04725	Organismal Systems	Nervous system	Cholinergic synapse	Cholinergic synapse	map04725	map04725	10.3	18.5	20.71	0	0	0	0	14.5	0	0
+map04727	Organismal Systems	Nervous system	GABAergic synapse	GABAergic synapse	map04727	map04727	0	0	25.04	0	0	0	0	0	0	16.38
+map04724	Organismal Systems	Nervous system	Glutamatergic synapse	Glutamatergic synapse	map04724	map04724	0	0	0	0	0	0	0	0	0	16.35
+map04723	Organismal Systems	Nervous system	Retrograde endocannabinoid signaling	Retrograde endocannabinoid signaling	map04723	map04723	0	53	0	16.67	10	25.83	0	0	0	0
+map04721	Organismal Systems	Nervous system	Synaptic vesicle cycle	Synaptic vesicle cycle	map04721	map04721	0	0	26.6	10.23	0	0	0	8.67	0	0
+map04750	Organismal Systems	Sensory system	Inflammatory mediator regulation of TRP channels	Inflammatory mediator regulation of TRP channels	map04750	map04750	0	0	0	0	0	0	11	0	0	0
+map04740	Organismal Systems	Sensory system	Olfactory transduction	Olfactory transduction	map04740	map04740	0	0	49	0	7.67	14.48	0	7.5	0	0
+map04742	Organismal Systems	Sensory system	Taste transduction	Taste transduction	map04742	map04742	0	0	0	0	0	0	0	0	0	9.67

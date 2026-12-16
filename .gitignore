@@ -1,0 +1,41 @@
+# Legacy analysis directories and archives (retain locally)
+Mozambique_Analysis/
+Mozambique results.zip
+South_Africa_Analysis/
+South_Africa_Analysis_Results.zip
+
+# Generated quality-control reports
+multiqc_report.html
+*_fastqc.html
+results/multiqc/
+
+# R temporary and generated files
+.Rhistory
+.RData
+Rplots.pdf
+
+# Installation and other log files
+*.log
+*.tmp
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Secrets and credentials
+.env
+*.pem
+*.key
+
+# Legacy root-level metadata (contains Mozambique and mixed samples)
+/metadata/
+
+# Legacy command notes; current analysis scripts are in scripts/R/
+/scripts/*.txt
+
+# Unrelated legacy FastQC summary and report
+/results/fastqc/
+/SRR15209125_1_fastqc.html
+
+# Temporary validation objects (retain locally)
+/results/objects/*_test.rds

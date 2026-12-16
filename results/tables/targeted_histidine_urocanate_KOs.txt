@@ -1,0 +1,141 @@
+K00602	purH; phosphoribosylaminoimidazolecarboxamide formyltransferase / IMP cyclohydrolase [EC:2.1.2.3 3.5.4.10]	397	364	479	494	843	446	387	484	541	556
+K00768	E2.4.2.21, cobU, cobT; nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase [EC:2.4.2.21]	95	214	124	71	60	158	167	71	56	70
+K00936	pdtaS; two-component system, sensor histidine kinase PdtaS [EC:2.7.13.3]	13	7	0	3	3	16	15	0	2	2
+K01089	hisB; imidazoleglycerol-phosphate dehydratase / histidinol-phosphatase [EC:4.2.1.19 3.1.3.15]	188	139	116	202	247	102	63	162	214	148
+K01458	hutG; N-formylglutamate deformylase [EC:3.5.1.68]	7	0	0	0	0	0	28	0	2	7
+K01468	hutI, AMDHD1; imidazolonepropionase [EC:3.5.2.7]	64	118	46	66	32	79	103	36	40	56
+K01479	hutG; formiminoglutamase [EC:3.5.3.8]	117	96	24	47	5	0	10	1	23	27
+K01492	purNH; phosphoribosylglycinamide/phosphoribosylaminoimidazolecarboxamide formyltransferase [EC:2.1.2.2 2.1.2.3]	0	0	0	0	0	0	2	0	0	3
+K01587	PAICS; phosphoribosylaminoimidazole carboxylase / phosphoribosylaminoimidazole-succinocarboxamide synthase [EC:4.1.1.21 6.3.2.6]	1	0	0	3	0	0	0	1	3	6
+K01588	purE; 5-(carboxyamino)imidazole ribonucleotide mutase [EC:5.4.99.18]	262	238	223	241	312	226	178	209	293	250
+K01589	purK; 5-(carboxyamino)imidazole ribonucleotide synthase [EC:6.3.4.18]	27	65	7	13	13	17	6	7	20	16
+K01590	hdc, HDC; histidine decarboxylase [EC:4.1.1.22]	6	65	0	0	2	17	2	0	2	0
+K01663	HIS7; imidazole glycerol-phosphate synthase [EC:4.3.2.10]	4	42	6	2	0	0	18	0	13	1
+K01693	hisB; imidazoleglycerol-phosphate dehydratase [EC:4.2.1.19]	141	216	213	212	260	240	146	215	267	189
+K01712	hutU, UROC1; urocanate hydratase [EC:4.2.1.49]	94	160	63	114	56	113	185	64	66	75
+K01745	hutH, HAL; histidine ammonia-lyase [EC:4.3.1.3]	89	193	64	111	51	118	140	78	64	74
+K01814	hisA; phosphoribosylformimino-5-aminoimidazole carboxamide ribotide isomerase [EC:5.3.1.16]	204	208	199	170	207	235	136	165	156	167
+K01923	purC; phosphoribosylaminoimidazole-succinocarboxamide synthase [EC:6.3.2.6]	312	265	320	310	351	322	249	278	333	312
+K02500	hisF; imidazole glycerol-phosphate synthase subunit HisF [EC:4.3.2.10]	274	248	235	206	241	220	170	180	182	209
+K02501	hisH; imidazole glycerol-phosphate synthase subunit HisH [EC:4.3.2.10]	227	201	186	161	188	198	100	206	166	174
+K02503	HINT1, hinT, hit; histidine triad (HIT) family protein	207	176	203	213	209	226	168	231	201	165
+K02668	pilS, pehS; two-component system, NtrC family, sensor histidine kinase PilS [EC:2.7.13.3]	1	0	0	0	1	12	5	0	0	3
+K04719	bluB; 5,6-dimethylbenzimidazole synthase [EC:1.13.11.79]	0	0	1	1	0	0	0	0	0	0
+K05603	hutF; formimidoylglutamate deiminase [EC:3.5.3.13]	0	1	0	0	0	0	2	0	0	0
+K05836	hutC; GntR family transcriptional regulator, histidine utilization repressor	2	6	0	5	0	1	6	1	1	1
+K06596	chpA; chemosensory pili system protein ChpA (sensor histidine kinase/response regulator)	2	6	4	6	3	9	12	5	1	3
+K06863	purP; 5-formaminoimidazole-4-carboxamide-1-(beta)-D-ribofuranosyl 5'-monophosphate synthetase [EC:6.3.4.23]	4	0	0	5	0	0	5	0	0	6
+K07561	DPH1, dph2; 2-(3-amino-3-carboxypropyl)histidine synthase [EC:2.5.1.108]	2	0	2	2	0	4	6	0	0	3
+K07636	phoR; two-component system, OmpR family, phosphate regulon sensor histidine kinase PhoR [EC:2.7.13.3]	586	564	614	865	1312	619	645	967	1050	692
+K07637	phoQ; two-component system, OmpR family, sensor histidine kinase PhoQ [EC:2.7.13.3]	2	57	0	6	0	2	2	0	18	3
+K07638	envZ; two-component system, OmpR family, osmolarity sensor histidine kinase EnvZ [EC:2.7.13.3]	8	75	4	12	7	11	15	1	31	18
+K07639	rstB; two-component system, OmpR family, sensor histidine kinase RstB [EC:2.7.13.3]	0	50	0	5	1	1	8	0	16	0
+K07640	cpxA; two-component system, OmpR family, sensor histidine kinase CpxA [EC:2.7.13.3]	9	77	2	6	6	10	9	4	27	7
+K07641	creC; two-component system, OmpR family, sensor histidine kinase CreC [EC:2.7.13.3]	2	58	0	2	1	1	2	3	18	0
+K07642	baeS, smeS; two-component system, OmpR family, sensor histidine kinase BaeS [EC:2.7.13.3]	17	51	14	15	4	12	14	23	21	6
+K07643	basS; two-component system, OmpR family, sensor histidine kinase BasS [EC:2.7.13.3]	4	53	0	2	1	0	1	0	12	2
+K07644	cusS, copS, silS; two-component system, OmpR family, heavy metal sensor histidine kinase CusS [EC:2.7.13.3]	10	105	3	11	1	7	14	0	52	8
+K07645	qseC; two-component system, OmpR family, sensor histidine kinase QseC [EC:2.7.13.3]	168	120	41	66	11	20	40	10	42	51
+K07646	kdpD; two-component system, OmpR family, sensor histidine kinase KdpD [EC:2.7.13.3]	214	234	196	152	79	296	285	123	104	133
+K07647	torS; two-component system, OmpR family, sensor histidine kinase TorS [EC:2.7.13.3]	3	46	0	0	2	0	6	0	18	1
+K07648	arcB; two-component system, OmpR family, aerobic respiration control sensor histidine kinase ArcB [EC:2.7.13.3]	4	58	0	4	4	0	12	2	17	4
+K07649	tctE; two-component system, OmpR family, sensor histidine kinase TctE [EC:2.7.13.3]	1	0	1	0	0	1	4	1	0	0
+K07650	cssS; two-component system, OmpR family, sensor histidine kinase CssS [EC:2.7.13.3]	16	1	0	17	0	12	22	7	1	12
+K07651	resE; two-component system, OmpR family, sensor histidine kinase ResE [EC:2.7.13.3]	19	0	9	3	0	18	20	6	1	7
+K07652	vicK; two-component system, OmpR family, sensor histidine kinase VicK [EC:2.7.13.3]	33	2	28	49	12	68	75	37	17	53
+K07653	mprB; two-component system, OmpR family, sensor histidine kinase MprB [EC:2.7.13.3]	1	0	1	0	0	2	2	0	0	3
+K07654	mtrB; two-component system, OmpR family, sensor histidine kinase MtrB [EC:2.7.13.3]	6	0	9	18	0	10	13	6	2	7
+K07656	trcS; two-component system, OmpR family, sensor histidine kinase TrcS [EC:2.7.13.3]	0	0	1	0	0	0	0	0	0	0
+K07673	narX; two-component system, NarL family, nitrate/nitrite sensor histidine kinase NarX [EC:2.7.13.3]	17	95	8	16	4	12	15	3	37	5
+K07674	narQ; two-component system, NarL family, nitrate/nitrite sensor histidine kinase NarQ [EC:2.7.13.3]	7	85	0	14	3	1	9	2	29	13
+K07675	uhpB; two-component system, NarL family, sensor histidine kinase UhpB [EC:2.7.13.3]	5	67	1	10	2	2	18	3	16	6
+K07676	rcsD; two-component system, NarL family, sensor histidine kinase RcsD [EC:2.7.13.3]	4	54	1	7	3	2	10	0	24	10
+K07677	rcsC; two-component system, NarL family, capsular synthesis sensor histidine kinase RcsC [EC:2.7.13.3]	7	94	0	9	1	2	10	1	30	2
+K07678	barA, gacS, varS; two-component system, NarL family, sensor histidine kinase BarA [EC:2.7.13.3]	3	55	40	9	2	1	20	1	19	22
+K07679	evgS, bvgS; two-component system, NarL family, sensor histidine kinase EvgS [EC:2.7.13.3]	27	44	51	73	246	9	21	73	179	80
+K07680	comP; two-component system, NarL family, sensor histidine kinase ComP [EC:2.7.13.3]	0	0	1	5	0	0	1	2	1	0
+K07681	vraS; two-component system, NarL family, vancomycin resistance sensor histidine kinase VraS [EC:2.7.13.3]	0	0	0	0	3	0	0	0	1	3
+K07700	dpiB, citA; two-component system, CitB family, cit operon sensor histidine kinase CitA [EC:2.7.13.3]	5	59	0	8	1	1	2	0	16	0
+K07701	dcuS; two-component system, CitB family, sensor histidine kinase DcuS [EC:2.7.13.3]	7	62	0	4	3	0	7	2	19	7
+K07704	lytS; two-component system, LytTR family, sensor histidine kinase LytS [EC:2.7.13.3]	19	3	8	7	8	13	15	8	5	21
+K07706	agrC, blpH, fsrC; two-component system, LytTR family, sensor histidine kinase AgrC [EC:2.7.13.3]	23	0	19	17	17	29	36	24	16	55
+K07708	glnL, ntrB; two-component system, NtrC family, nitrogen regulation sensor histidine kinase GlnL [EC:2.7.13.3]	111	76	23	45	6	10	15	1	24	34
+K07709	zraS, hydH; two-component system, NtrC family, sensor histidine kinase HydH [EC:2.7.13.3]	5	70	3	1	1	8	12	0	27	3
+K07710	atoS; two-component system, NtrC family, sensor histidine kinase AtoS [EC:2.7.13.3]	0	45	0	0	1	1	2	1	16	0
+K07711	glrK, qseE; two-component system, NtrC family, sensor histidine kinase GlrK [EC:2.7.13.3]	4	120	0	9	3	0	6	0	37	1
+K07716	pleC; two-component system, cell cycle sensor histidine kinase PleC [EC:2.7.13.3]	7	0	10	6	3	8	7	8	3	7
+K07717	glnK; two-component system, sensor histidine kinase GlnK [EC:2.7.13.3]	6	2	5	7	2	18	29	6	11	6
+K07718	yesM; two-component system, sensor histidine kinase YesM [EC:2.7.13.3]	154	50	328	151	67	427	298	142	146	204
+K07768	senX3; two-component system, OmpR family, sensor histidine kinase SenX3 [EC:2.7.13.3]	25	0	1	10	2	3	2	2	1	2
+K07769	nblS, dfr, dspA, hik33; two-component system, OmpR family, sensor histidine kinase NblS [EC:2.7.13.3]	1	0	0	2	0	1	0	5	1	2
+K07777	degS; two-component system, NarL family, sensor histidine kinase DegS [EC:2.7.13.3]	5	1	24	2	2	22	11	7	9	2
+K07778	desK; two-component system, NarL family, sensor histidine kinase DesK [EC:2.7.13.3]	0	0	0	0	2	0	0	3	0	4
+K08082	algZ; two-component system, LytTR family, sensor histidine kinase AlgZ [EC:2.7.13.3]	0	39	12	0	0	0	6	0	1	0
+K08296	sixA; phosphohistidine phosphatase [EC:3.1.3.-]	31	48	5	40	8	7	12	17	18	1
+K08475	pgtB; two-component system, NtrC family, phosphoglycerate transport system sensor histidine kinase PgtB [EC:2.7.13.3]	0	44	0	0	0	1	0	0	0	0
+K09683	hutP; hut operon positive regulatory protein	4	0	2	2	0	1	0	0	0	0
+K10014	hisJ; histidine transport system substrate-binding protein	124	214	23	36	1	6	13	1	58	27
+K10015	hisM; histidine transport system permease protein	3	41	0	2	0	2	1	0	11	0
+K10016	hisQ; histidine transport system permease protein	0	49	0	2	0	0	3	1	13	1
+K10017	hisP; histidine transport system ATP-binding protein [EC:7.4.2.1]	6	54	135	2	0	1	1	0	17	1
+K10125	dctB; two-component system, NtrC family, C4-dicarboxylate transport sensor histidine kinase DctB [EC:2.7.13.3]	2	25	4	0	0	16	1	0	2	5
+K10681	saeS; two-component system, OmpR family, sensor histidine kinase SaeS [EC:2.7.13.3]	0	0	0	0	0	0	2	4	0	3
+K10715	rpfC; two-component system, sensor histidine kinase RpfC [EC:2.7.13.3]	1	0	5	1	0	2	0	1	23	0
+K10819	E2.7.13.3; histidine kinase [EC:2.7.13.3]	10	1	6	10	8	18	17	14	10	8
+K10942	flrB, fleS, flaL; two-component system, sensor histidine kinase FlrB [EC:2.7.13.3]	128	0	30	33	0	0	0	1	1	29
+K11231	SLN1; osomolarity two-component system, sensor histidine kinase SLN1 [EC:2.7.13.3]	1	0	0	0	0	0	0	1	0	0
+K11356	cikA; two-component system, sensor histidine kinase and response regulator [EC:2.7.13.3]	2	0	0	0	0	0	0	0	0	1
+K11357	divJ; two-component system, cell cycle sensor histidine kinase DivJ [EC:2.7.13.3]	3	0	0	0	0	0	0	0	0	0
+K11383	kinB; two-component system, NtrC family, sensor histidine kinase KinB [EC:2.7.13.3]	3	2	13	1	0	2	6	9	1	3
+K11526	pixL; two-component system, chemotaxis family, sensor histidine kinase and response regulator PixL	0	0	0	0	0	0	0	1	0	0
+K11527	K11527; two-component system, sensor histidine kinase and response regulator [EC:2.7.13.3]	39	91	7	4	24	71	33	15	6	9
+K11614	yufL, malK; two-component system, CitB family, sensor histidine kinase MalK [EC:2.7.13.3]	4	62	1	8	6	1	10	6	19	13
+K11617	liaS; two-component system, NarL family, sensor histidine kinase LiaS [EC:2.7.13.3]	0	0	0	0	3	0	0	0	1	3
+K11623	ydfH; two-component system, NarL family, sensor histidine kinase YdfH [EC:2.7.13.3]	0	0	0	0	0	0	0	1	0	0
+K11629	bceS; two-component system, OmpR family, bacitracin resistance sensor histidine kinase BceS [EC:2.7.13.3]	0	0	0	1	0	0	0	0	0	1
+K11633	yxdK; two-component system, OmpR family, sensor histidine kinase YxdK [EC:2.7.13.3]	1	0	0	0	0	0	0	0	0	0
+K11637	citS; two-component system, CitB family, sensor histidine kinase CitS [EC:2.7.13.3]	0	0	1	1	0	0	0	1	1	0
+K11691	K11691, dctS; two-component system, CitB family, sensor histidine kinase DctS [EC:2.7.13.3]	0	0	0	0	0	0	4	2	0	1
+K11711	dctS; two-component system, LuxR family, sensor histidine kinase DctS [EC:2.7.13.3]	7	3	2	0	1	6	4	1	7	1
+K11808	ADE2; phosphoribosylaminoimidazole carboxylase [EC:4.1.1.21]	2	0	0	0	1	1	0	0	0	0
+K12294	comD; two-component system, LytTR family, sensor histidine kinase ComD [EC:2.7.13.3]	0	0	0	0	0	0	1	2	1	0
+K13040	ttrS; two-component system, LuxR family, sensor histidine kinase TtrS [EC:2.7.13.3]	22	27	10	15	18	26	21	9	14	6
+K13490	wspE; two-component system, chemotaxis family, sensor histidine kinase and response regulator WspE	2	0	0	0	0	1	1	0	0	0
+K13587	cckA; two-component system, cell cycle sensor histidine kinase and response regulator CckA [EC:2.7.13.3]	2	0	1	2	0	2	3	0	3	8
+K13588	chpT; histidine phosphotransferase ChpT	1	0	0	0	0	1	3	0	0	9
+K13598	ntrY; two-component system, NtrC family, nitrogen regulation sensor histidine kinase NtrY [EC:2.7.13.3]	1	1	0	0	0	1	4	10	0	9
+K14489	AHK2_3_4; arabidopsis histidine kinase 2/3/4 (cytokinin receptor) [EC:2.7.13.3]	0	0	0	0	1	0	0	0	0	0
+K14638	SLC15A3_4, PHT; solute carrier family 15 (peptide/histidine transporter), member 3/4	0	0	1	0	0	2	0	0	0	0
+K14978	ssrA; two-component system, LuxR family, secretion system sensor histidine kinase SsrA	0	0	46	0	0	1	2	0	6	8
+K14980	chvG; two-component system, OmpR family, sensor histidine kinase ChvG [EC:2.7.13.3]	1	0	0	1	0	0	0	0	1	1
+K14982	ciaH; two-component system, OmpR family, sensor histidine kinase CiaH [EC:2.7.13.3]	1	0	1	1	5	1	0	1	0	5
+K14988	salK; two-component system, NarL family, secretion system sensor histidine kinase SalK	0	0	1	0	0	4	0	1	2	0
+K15011	regB, regS, actS; two-component system, sensor histidine kinase RegB [EC:2.7.13.3]	6	2	4	2	1	12	19	2	11	3
+K16234	hutT; histidine transporter	0	6	0	0	0	0	0	1	1	0
+K16236	hutM; histidine permease	0	0	0	0	2	1	0	0	0	4
+K17060	aauS; two-component system, sensor histidine kinase AauS [EC:2.7.13.3]	0	23	0	0	0	0	0	0	0	0
+K17062	bgtB; arginine/lysine/histidine/glutamine transport system substrate-binding and permease protein	1	1	0	8	0	1	1	0	0	2
+K17063	bgtA; arginine/lysine/histidine/glutamine transport system ATP-binding protein [EC:7.4.2.1]	2	0	0	1	0	1	2	0	1	3
+K17363	urdA; urocanate reductase [EC:1.3.99.33]	46	9	24	35	10	69	31	13	2	38
+K18143	adeS; two-component system, OmpR family, sensor histidine kinase AdeS [EC:2.7.13.3]	2	3	4	7	0	7	19	5	0	1
+K18345	vanSB, vanS, vanSD; two-component system, OmpR family, sensor histidine kinase VanS [EC:2.7.13.3]	12	4	10	15	4	70	20	23	8	22
+K18350	vanSC, vanSE, vanSG; two-component system, OmpR family, sensor histidine kinase VanS [EC:2.7.13.3]	64	10	50	32	16	77	49	26	21	51
+K18940	arlS; two-component system, OmpR family, sensor histidine kinase ArlS [EC:2.7.13.3]	0	0	4	4	0	3	8	0	0	0
+K19077	graS; two-component system, OmpR family, sensor histidine kinase GraS [EC:2.7.13.3]	0	0	0	2	0	1	2	0	0	1
+K19081	braS, bceS; two-component system, OmpR family, sensor histidine kinase BraS/BceS [EC:2.7.13.3]	39	0	45	36	8	70	76	24	12	33
+K19199	SETD3; protein-histidine N-methyltransferase [EC:2.1.1.85]	0	0	2	0	0	0	0	0	0	0
+K19609	pfeS, pirS; two-component system, OmpR family, sensor histidine kinase PfeS [EC:2.7.13.3]	0	0	0	0	0	0	6	0	0	0
+K19616	fitF; two-component system, sensor histidine kinase and response regulator FitF [EC:2.7.13.3]	0	0	0	1	0	6	2	0	0	0
+K19690	CHK1; osomolarity two-component system, sensor histidine kinase CHK1 [EC:2.7.13.3]	1	0	0	0	0	0	6	0	0	0
+K19691	NIK1, TCSC; osomolarity two-component system, sensor histidine kinase NIK1 [EC:2.7.13.3]	0	0	0	0	0	1	0	0	0	0
+K19692	TCSA; osomolarity two-component system, sensor histidine kinase TcsA [EC:2.7.13.3]	1	0	0	0	0	0	0	1	0	1
+K19694	chiS; two-component system, sensor histidine kinase ChiS	3	0	0	10	0	0	11	0	0	1
+K20263	fusK; two-component system, NarL family, sensor histidine kinase FusK [EC:2.7.13.3]	2	67	0	4	1	0	9	0	16	1
+K20487	nisK, spaK; two-component system, OmpR family, lantibiotic biosynthesis sensor histidine kinase NisK/SpaK [EC:2.7.13.3]	50	85	88	29	15	115	63	47	30	31
+K20971	ladS; two-component system, sensor histidine kinase LadS	2	0	1	3	0	0	0	0	3	0
+K20972	retS; two-component system, sensor histidine kinase RetS	0	0	0	0	0	4	0	0	0	0
+K20973	sagS; two-component system, sensor histidine kinase SagS [EC:2.7.13.3]	0	3	0	0	1	2	4	2	0	0
+K20974	K20974; two-component system, sensor histidine kinase [EC:2.7.13.3]	6	0	0	1	0	0	6	1	2	0
+K20975	K20975; two-component system, sensor histidine kinase [EC:2.7.13.3]	0	0	0	1	0	0	0	0	0	0
+K20976	hptB; histidine phosphotransfer protein HptB	2	0	0	0	0	2	3	0	0	0
+K22465	bzaA_B; 5-hydroxybenzimidazole synthase [EC:4.1.99.23]	1	0	0	0	0	0	0	0	0	0

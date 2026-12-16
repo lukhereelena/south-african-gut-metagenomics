@@ -1,0 +1,11 @@
+#SampleID	Description	TreatmentGroup	ForwardFastqFile	ReverseFastqFile
+SRR17048881	South Africa	Control	/inputs/SRR17048881_nonhuman_1.fastq.gz	/inputs/SRR17048881_nonhuman_2.fastq.gz
+SRR17048885	South Africa	Control	/inputs/SRR17048885_nonhuman_1.fastq.gz	/inputs/SRR17048885_nonhuman_2.fastq.gz
+SRR17048888	South Africa	Control	/inputs/SRR17048888_nonhuman_1.fastq.gz	/inputs/SRR17048888_nonhuman_2.fastq.gz
+SRR17048932	South Africa	Control	/inputs/SRR17048932_nonhuman_1.fastq.gz	/inputs/SRR17048932_nonhuman_2.fastq.gz
+SRR17048935	South Africa	Control	/inputs/SRR17048935_nonhuman_1.fastq.gz	/inputs/SRR17048935_nonhuman_2.fastq.gz
+SRR17048938	South Africa	Control	/inputs/SRR17048938_nonhuman_1.fastq.gz	/inputs/SRR17048938_nonhuman_2.fastq.gz
+SRR17048941	South Africa	Control	/inputs/SRR17048941_nonhuman_1.fastq.gz	/inputs/SRR17048941_nonhuman_2.fastq.gz
+SRR17048944	South Africa	Control	/inputs/SRR17048944_nonhuman_1.fastq.gz	/inputs/SRR17048944_nonhuman_2.fastq.gz
+SRR17048947	South Africa	Control	/inputs/SRR17048947_nonhuman_1.fastq.gz	/inputs/SRR17048947_nonhuman_2.fastq.gz
+SRR17048950	South Africa	Control	/inputs/SRR17048950_nonhuman_1.fastq.gz	/inputs/SRR17048950_nonhuman_2.fastq.gz
