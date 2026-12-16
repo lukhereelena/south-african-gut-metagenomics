@@ -1,5 +1,7 @@
 # South African Gut Microbiome: Exploratory Functional Profiling
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25274315.svg)](https://doi.org/10.5281/zenodo.25274315)
+
 This project explores taxonomic composition and microbial functional potential in ten South African shotgun metagenomic samples from BioProject PRJNA678454.
 
 A particular focus is histidine and urocanate metabolism, including candidate microbial genes relevant to imidazole propionate (ImP)-associated metabolism.
