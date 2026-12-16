@@ -92,6 +92,12 @@ The processed taxonomic and functional abundance matrices were generated using t
 
 4. NCBI BioProject PRJNA678454. https://www.ncbi.nlm.nih.gov/bioproject/PRJNA678454
 
+## Licensing
+
+The original R analysis scripts are licensed under the MIT License (see `LICENSE-CODE`).
+
+This licence applies only to the original code authored for this project. It does not automatically apply to processed datasets, metadata, figures, or third-party materials, which remain subject to their respective source terms and permissions.
+
 ## Limitations
 
 - Only ten samples are included.
